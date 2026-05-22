@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moon Café | Inicio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand">
+        <img src="assets/images/MoonCafeSolo.png" alt="Logo de Moon Café" class="brand-logo" />
+        <span>Moon Café</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger" aria-label="Abrir menú de navegación">
+        <span></span><span></span><span></span>
+      </label>
+
+      <div class="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a href="menu.html">Menú digital</a>
+        <a href="#ubicacion">Ubicación</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <img src="assets/images/MoonCafe2.png" alt="Logo principal Moon Café" class="logo-circle" />
+        <h1>Moon Café</h1>
+        <p class="eyebrow">Guadalajara, Jalisco</p>
+        <p class="hero-text">Un espacio sobrio, cálido y elegante para disfrutar bebidas, postres y moments tranquilos bajo una estética inspirada en la noche.</p>
+        <a href="menu.html" class="btn primary">Ver menú digital</a>
+      </div>
+    </section>
+
+    <section class="intro-video section-pad">
+      <div class="container split">
+        <div>
+          <p class="section-tag">Video introductorio</p>
+          <h2>Conoce la experiencia Moon Café</h2>
+          <p>En esta sección se integrará un video breve de presentación de la cafetería. El video está configurado con controles para que el usuario decida cuándo reproducirlo.</p>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" poster="assets/images/video_thumbnail.png">
+            <source src="assets/videos/mooncafe.mp4" type="video/mp4" />
+            Tu navegador no soporta video HTML5.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad warm-section">
+      <div class="container section-title">
+        <p class="section-tag">Galería destacada</p>
+        <h2>Ambiente, café y calma</h2>
+        <p>Imágenes principles del sitio. El carrusel visual muestra una imagen al centro y dos laterales con menor tamaño para dar profundidad.</p>
+      </div>
+
+      <div class="carousel container" aria-label="Galería visual de Moon Café">
+        <article class="carousel-item side left">
+          <img src="assets/images/cafe.jpg" alt="Img1 lateral de café" />
+        </article>
+        <article class="carousel-item main">
+          <img src="assets/images/comida.jpg" alt="Img2 principal de Moon Café" />
+        </article>
+        <article class="carousel-item side right">
+          <img src="assets/images/pan.jpg" alt="Img3 lateral de postre" />
+        </article>
+      </div>
+
+      <div class="center-actions">
+        <a href="galeria.html" class="btn secondary">Ver galería completa</a>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container cards-3">
+        <article class="info-card">
+          <h3>Bebidas de especialidad</h3>
+          <p>Café caliente, bebidas frías, infusiones y opciones de temporada con una presentación cuidada.</p>
+        </article>
+        <article class="info-card">
+          <h3>Postres y panadería</h3>
+          <p>Opciones dulces para acompañar la experiencia, con un estilo visual cálido y artesanal.</p>
+        </article>
+        <article class="info-card">
+          <h3>Ambiente nocturno</h3>
+          <p>Diseño sobrio, música suave y una identidad inspirada en tonos lunares, verdes y café.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="section-pad location-section">
+      <div class="container split reverse">
+        <div class="map-placeholder">
+          <img src="assets/images/mapa.png" alt="Img3 lateral de postre" />
+        </div>
+        <div>
+          <p class="section-tag">Ubicación</p>
+          <h2>Nos encontramos en Guadalajara, Jalisco</h2>
+          <p><strong>Dirección ficticia:</strong> Calle Luna 128, Colonia Americana, Guadalajara, Jalisco.</p>
+          <p><strong>Horario:</strong> Lunes a domingo de 8:00 a.m. a 10:00 p.m.</p>
+          <p><strong>Contacto:</strong> contacto@mooncafe.demo</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Moon Café</h3>
+        <p>Tu momento, tu café.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a href="menu.html">Menú digital</a>
+      </div>
+      <div>
+        <h3>Multimedia</h3>
+        <p>Imágenes, video y audio se integrarán desde la carpeta <strong>assets</strong>.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

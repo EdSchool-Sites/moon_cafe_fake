@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moon Café | Galería</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand">
+        <img src="assets/images/MoonCafeSolo.png" alt="Logo de Moon Café" class="brand-logo" />
+        <span>Moon Café</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger" aria-label="Abrir menú de navegación"><span></span><span></span><span></span></label>
+      <div class="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a href="menu.html">Menú digital</a>
+        <a href="index.html#ubicacion">Ubicación</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-tag">Galería</p>
+        <h1>Imágenes del ambiente Moon Café</h1>
+        <p>Esta sección contendrá fotografías y material visual editado para reforzar la identidad de la cafetería.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container gallery-grid">
+        <figure><img src="assets/images/cafe.jpg" alt="Bebida Moon Café" /><figcaption>Café</figcaption></figure>
+        <figure><img src="assets/images/cafe2.jpg" alt="Bebida fría Moon Café" /><figcaption>Bebida fría</figcaption></figure>
+        <figure><img src="assets/images/comida.jpg" alt="Sandwhich Lunar" /><figcaption>Sandwhich Lunar</figcaption></figure>
+        <figure><img src="assets/images/comida6.jpg" alt="Chilaquiles" /><figcaption>Chilaquiles</figcaption></figure>
+        <figure><img src="assets/images/pan.jpg" alt="Pan de holadre" /><figcaption>Pan de holadre</figcaption></figure>
+        <figure><img src="assets/images/MoonCafeSolo.png" alt="Identidad Moon Café" /><figcaption>Moon Café</figcaption></figure>
+      </div>
+    </section>
+
+    <div class="video-card">
+      <video controls preload="metadata" poster="assets/images/video_thumbnail.png">
+        <source src="assets/videos/mooncafe.mp4" type="video/mp4" />
+        Tu navegador no soporta video HTML5.
+      </video>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-grid"><div><h3>Moon Café</h3><p>Galería multimedia.</p></div><div><h3>Volver</h3><a href="index.html">Inicio</a><a href="menu.html">Menú digital</a></div><div><h3>Ubicación</h3><p>Guadalajara, Jalisco.</p></div></div></footer>
+</body>
+</html>
